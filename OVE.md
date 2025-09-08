@@ -1,4 +1,4 @@
-Welcome to the openVectorEditor wiki!
+[Welcome to the openVectorEditor wiki!](https://github.com/ibanknatoPrad/openVectorEditor/wiki/Home)
 
 https://barionleg.github.io/MolPaintJS/docs/index.html
 
